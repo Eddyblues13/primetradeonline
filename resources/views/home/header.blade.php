@@ -42,6 +42,7 @@ window.smartsupp||(function(d) {
     <noscript> Powered by <a href=“https://www.smartsupp.com” target=“_blank”>Smartsupp</a></noscript>
 
 
+
 </head>
 
 <body>
@@ -49,7 +50,7 @@ window.smartsupp||(function(d) {
         <div class="container">
             <a class="navbar-brand" href="/">
                 <div class="brand-icon"><img src="assets/img/android-chrome-36x36.png" alt=""></div>
-                Prime Trade Exchange 
+                Prime Trade Exchange
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar"
                 aria-controls="sidebarMenu">
